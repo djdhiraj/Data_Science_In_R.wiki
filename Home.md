@@ -1,4 +1,3 @@
-Welcome to the R_Model wiki
 *Basic Graphics
 1). Histogram
 2). Bar / Line Chart
